@@ -185,7 +185,7 @@ const icon=(i,s=22)=>`<svg width="${s*1.15}" height="${s*1.15}" viewBox="0 0 24 
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
 
-const US={id:'us',v:12,name:'A Krillion about us',secs:25,qs:[
+const US={id:'us',v:13,name:'A Krillion about us',secs:25,qs:[
  {p:"Name a date we've been on",a:`dog: Climbing, rock climbing, bouldering, climbing gym, climb
 dog: Gym, lifting, weightlifting, weight lifting, weights, working out, workout, work out, going to the gym
 dog: Food, dinner, lunch, breakfast, brunch, dessert, restaurant, eating, eating out, going out to eat, takeout, coffee, cafe, bakery, boba, bubble tea, milk tea, matcha, smoothie, ice cream, gelato, froyo, frozen yogurt, donut, donuts, doughnut, crepe, crepes, mochi, pastry, pastries, cake, cookies, sushi, ramen, pho, pizza, tacos, taco, burrito, burger, burgers, fries, wings, chicken, fried chicken, dumplings, noodles, dim sum, hot pot, hotpot, kbbq, korean bbq, korean barbecue, bbq, barbecue, steak, seafood, oysters, fish and chips, poke, pasta, sandwich, sandwiches, bagels, pancakes, waffles, salad, thai food, mexican food, chinese food, japanese food, korean food, italian food, indian food, vietnamese food, teriyaki, curry, food truck, food trucks, snacks, candy, chocolate
@@ -193,6 +193,9 @@ dog: Pokemon cards, pokemon, pokemon card, pokemon tcg, opening packs, opening p
 cat: Thrifting, thrift, thrift store, thrift shopping, thrift stores, goodwill, value village, savers, shopping, the mall, mall, outlets, outlet mall, window shopping
 cat: Pike Place Market, pike place, pike market, pikes place, pikes place market, pike, public market
 cat: Movies, movie, the movies, movie theater, movie theatre, cinema, theater, theatre, amc, regal, movie night, watching a movie
+cat: trampoline, trampoline park, tramp park
+cat: arcade, round 1, round one, claw machine
+cat: bowling, bowl
 fox: The zoo, zoo, woodland park zoo, point defiance zoo
 fox: Card show, card shows, card convention, trading card show, pokemon card show
 fox: Sunset watching, sunset, sunsets, watching the sunset, watching sunsets, watch the sunset, watching sunset
@@ -207,6 +210,7 @@ dog: Ku Sushi, ku
 dog: McDonald's, mcdonalds, mcdonald, mcd, mcds, mickey ds, maccas
 dog: Taco Bell, taco bell
 dog: Starbucks, starbucks
+dog: Timeless Tea, timeless, timeless tea
 cat: H Mart, hmart, h-mart
 cat: Din Tai Fung, dintaifung, dtf
 cat: Chipotle, chipotle
@@ -950,6 +954,7 @@ dog: Safeway, safeway
 dog: QFC, quality food centers
 dog: H Mart, hmart, h-mart
 dog: REI
+dog: fred meyer, Fred Meyer
 cat: Uwajimaya, uwaji, uwajimaya
 cat: Uniqlo, uniqlo
 cat: Value Village, value village
@@ -968,6 +973,7 @@ fox: GameStop, game stop
 fox: Zulu's, zulus, zulu, zulus records
 fox: Curio Cavern, curio, curio cavern
 fox: JD Sports, jd sports, Jd sports, Jd Sports, JD
+fox: zoo store, zoo souvenir store, zoo souvenir
 fox: Lego Store, lego, legos, lego store
 fox: Miniso, miniso
 fox: Kinokuniya, books kinokuniya, kinokuniya bookstore, kinokuniya books
