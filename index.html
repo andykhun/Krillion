@@ -205,10 +205,15 @@ leopard: Packet pickup, packet pick up, race packet pickup, packet, bib pickup, 
 dog: Carmelo's, carmelos, carmelo
 dog: Ku Sushi, ku
 dog: McDonald's, mcdonalds, mcdonald, mcd, mcds, mickey ds, maccas
-dog: Taco Bell, tacobell
+dog: Taco Bell, taco bell
+dog: Starbucks, starbucks
 cat: H Mart, hmart, h-mart
 cat: Din Tai Fung, dintaifung, dtf
-cat: Chipotle
+cat: Chipotle, chipotle
+cat: Molly moon's, molly moons, Molly Moon's
+cat: shake shack, Shake Shack
+cat: joe and the juice, Joe And The Juice
+cat: Hey Bagel, hey bagel
 fox: Olive Garden
 fox: Cheesecake Factory, the cheesecake factory, cheesecake
 fox: Ono Poke, ono
@@ -217,12 +222,13 @@ fox: Molly Moon's, molly moons, molly moon, molly moons ice cream
 fox: Dick's Burgers, dicks, dicks burger, dicks drive in, dicks drive-in, dih burgers, dih burger, dih
 fox: Uwajimaya, uwajimaya food court, inside uwajimaya, uwaji
 fox: Halal Smash Burger, halal smash, halal smashburger, halal smash burgers, halal burger
+fox: Kajiken, kajiken
 wolf: Kura Revolving Sushi, kura, kura sushi, kura revolving sushi bar, revolving sushi, conveyor belt sushi
 wolf: Sushi Spott, sushi spot, sushispott
 wolf: Auntie Anne's, auntie annes, aunty annes, auntie anne, aunty anne, auntie annes pretzels
 wolf: BJ's, bjs, bj, bjs brewhouse, bjs restaurant
 wolf: Auntie Irene's, auntie irenes, aunty irenes, auntie irene, aunty irene, aunt irenes, irenes, irene
-leopard: Indigo Cow, indigo, the indigo cow`},
+leopard: Indigo Cow, indigo, indigo cow, the indigo cow`},
  {p:"Name a city we've been to",a:`dog: Seattle, sea
 dog: Des Moines
 dog: Mountlake Terrace, mountlake, mlt, mountlake terr
@@ -231,6 +237,7 @@ cat: Capitol Hill, capital hill, cap hill, capitol hil
 cat: Chinatown / ID, chinatown, international district, id, cid, chinatown international district, chinatown-international district, the id
 cat: Westlake, westlake center, westlake park
 cat: Edmonds, edmunds
+cat: Bothell, bothell
 fox: Federal Way, fed way, federalway
 fox: Kent
 fox: Tukwila / Southcenter, tukwila, southcenter, south center, southcenter mall, westfield southcenter
@@ -939,33 +946,40 @@ wolf: Amaura
 wolf: Glastrier
 leopard: Tyrunt`},
  {p:"Name a store we've been to",a:`dog: Target
-dog: Safeway
+dog: Safeway, safeway
 dog: QFC, quality food centers
 dog: H Mart, hmart, h-mart
 dog: REI
-cat: Uwajimaya, uwaji
-cat: Uniqlo
-cat: Value Village
-cat: Goodwill
+cat: Uwajimaya, uwaji, uwajimaya
+cat: Uniqlo, uniqlo
+cat: Value Village, value village
+cat: Goodwill, goodwill
 cat: HomeGoods, home goods
+cat: foot locker, Foot Locker
 cat: Arc'teryx, arcteryx, arcterix, arc teryx, arc
 cat: Burlington, burlington coat factory
-cat: Ross, ross dress for less
-cat: Marshalls, marshall
+cat: Ross, ross dress for less, ross
+cat: Marshalls, marshalls
+cat: Pink gorilla, pink gorilla, Pink Gorilla, pink gorilla games, Pink Gorilla Games
 fox: Tabletop Village, table top village
 fox: Barnes & Noble, barnes and noble, barnes, b&n
 fox: Plato's Closet, platos, platos closet, plato
 fox: GameStop, game stop
 fox: Zulu's, zulus, zulu, zulus records
-fox: Curio Cavern
-wolf: Nomad
-wolf: Golden Age Collectibles, golden age
+fox: Curio Cavern, curio, curio cavern
+fox: JD Sports, jd sports, Jd sports, Jd Sports, JD
+fox: lego, Lego, legos, Legos, Lego Store, lego store
+fox: miniso, Miniso
+fox: Books Kinokuniya, books kinokuniya, kinokuniya, Kinokuniya, kinokuniya bookstore, kinokuniya books
+wolf: Nomad, nomad
+wolf: Golden Age Collectibles, golden age, golden age collectibles
 wolf: Market Magic Shop, market magic, magic shop
 wolf: Holy Cow Records, holy cow
 wolf: Gradient Art Gallery, gradient, gradient gallery, gradient art
 wolf: Gift shop in Vancouver, gift shop vancouver, vancouver gift shop, gift shop
 wolf: Card Armory
-wolf: Local Legends Cards, local legends, local legend
+wolf: road runner, Road Runner Sports, Road runner, Road Runner, road runner sports
+wolf: Local Legends Cards, local legends, local legends
 leopard: Indigo Books, indigo, indigo bookstore, chapters indigo`},
  {p:"Name a reason you're my favorite person",any:1,a:``}]};
 const BUILTIN=[US];
@@ -1022,7 +1036,7 @@ function drawGauge(m){
 function renderStart(){
   $('tierKey').innerHTML=TIERS.slice(1).map((t,j)=>`<span class="tier">${icon(j+1,16)}${t.n} · ${t.p*M} m</span>`).join('');
   const b=hist.filter(h=>h.pack===pack(cur).id).reduce((a,h)=>Math.max(a,h.m),0);
-  $('best').textContent=b?`Your deepest dive: ${b.toLocaleString()} m`:'';
+  // $('best').textContent=b?`Your deepest dive: ${b.toLocaleString()} m`:'';
   if(!game||!game.live){$('start').hidden=false;$('round').hidden=true;$('results').hidden=game&&game.done?false:true;if(game&&game.done)$('start').hidden=true;drawGauge(game&&game.done?game.m:0)}
 }
 
